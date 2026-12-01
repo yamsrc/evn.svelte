@@ -31,13 +31,13 @@
   }
 </script>
 
-<!-- At the end of the screen, above the navigation. It grows out of that corner and goes back into it -->
+<!-- At the end of the screen, above the navigation and under what it opens. It grows out of that corner and goes back into it -->
 {#if $open !== null}
   <div
     role="region"
     aria-label={$dict.title}
     class={[
-      'fixed end-4 bottom-[calc(env(safe-area-inset-bottom)+6rem)] z-1040 w-[calc(100%-2rem)] max-w-md',
+      'fixed end-4 bottom-[calc(env(safe-area-inset-bottom)+6rem)] z-40 w-[calc(100%-2rem)] max-w-md',
       'origin-bottom-right rtl:origin-bottom-left',
     ]}
     in:scale={{ start: GROWTH.start, duration: GROWTH.in, easing: backOut }}
