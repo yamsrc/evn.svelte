@@ -10,13 +10,8 @@ settings:
   expenses:
     description: Gedeelde uitgaven en geldactiviteiten
     title: Uitgaven
-  adventures:
-    title: Avonturen
-    description: Avontuurlijke uitgaven en leden
 permission:
-  prompt: >-
-    Zet meldingen aan om direct updates te krijgen over uitgaven, bonnen en
-    andere activiteiten.
+  prompt: Zet meldingen aan om direct updates te krijgen over uitgaven, bonnen en andere activiteiten.
   button: Meldingen inschakelen
   dismiss: Sluiten
   dismissed: Je kunt meldingen later altijd inschakelen via je accountinstellingen.

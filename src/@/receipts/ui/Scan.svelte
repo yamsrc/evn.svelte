@@ -2,7 +2,6 @@
   import { ScanText } from '@lucide/svelte'
   import { paywall } from '@/purchases/ui'
   import { account } from '@/iam'
-  import { track } from '@/ga'
   import { premium } from '@/accounts'
   import { Button } from '$ui/button'
   import { styles, takeoff } from '$lib/tools'
@@ -43,7 +42,6 @@
     target.value = ''
     fullscreen?.show()
     progress?.upload(file)
-    track('receipts.upload')
   }
 
   function oncomplete(id: string) {

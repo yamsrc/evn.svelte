@@ -1,0 +1,18 @@
+title: Chaguo zako za faragha
+manage: Vidakuzi
+description: Tunatumia vidakuzi kwa ajili ya utendaji muhimu na, kwa idhini yako, kwa uchanganuzi na matangazo yaliyobinafsishwa pamoja na washirika wetu.
+allow: Kubali zote
+choose: Weka mapendeleo
+choices: Mipangilio ya vidakuzi
+choicesHint: Chagua tunachoweza kuhifadhi kwenye kifaa chako. Unaweza kubadilisha hili wakati wowote.
+necessary: Muhimu
+necessaryHint: Hukuweka ukiwa umeingia na hulinda usalama wa tovuti. Huwa vimewashwa kila wakati.
+analytics: Uchanganuzi
+analyticsHint: Kupima matembeleo na jinsi tovuti inavyotumiwa ili tuweze kuiboresha.
+ads: Matangazo
+adsHint: Kupima ufanisi na kubinafsisha matangazo, ikiwa ni pamoja na kwa kushirikiana na washirika wetu wa matangazo.
+save: Hifadhi chaguo
+accept: Kubali
+reject: Kataa
+privacy: Sera ya Faragha
+policy: /privacy/

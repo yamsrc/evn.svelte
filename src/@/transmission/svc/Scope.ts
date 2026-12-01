@@ -1,11 +1,10 @@
-export type Domain = 'accounts' | 'contacts' | 'groups' | 'expenses' | 'adventures' | 'receipts'
+export type Domain = 'accounts' | 'contacts' | 'groups' | 'expenses' | 'receipts'
 
 export type EventMap = {
   accounts: 'created'
   contacts: 'connected' | 'transferred' | 'unchained'
   groups: 'joined'
   expenses: 'expense'
-  adventures: 'joined' | 'expense'
   receipts: 'joined'
 }
 

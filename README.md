@@ -7,7 +7,11 @@
 
 ## Environment Variables
 
-`.evn.local` file:
+- `.env`: the public values of production, which Cloudflare Pages builds with
+- `.env.development`: what `npm run dev` runs with — the local API, no Google tags
+- `.env.development.local`: your own overrides of it, not committed
 
-- `PUBLIC_API_ORIGIN`: set to `https://the.evnapp.com` to use the production API
-- `PUBLIC_VAPID_PUBLIC_KEY`: `BKNMZVA7kOQfQXgcUfVDog7NqA0uDrbCIbf5Tt3VFhvzsB1wosNCvBVgH0wX1v4vukO0bzUzXMNJxnNVZ863FXQ`
+## Deployment
+
+Cloudflare Pages: `adapter-auto` resolves `adapter-cloudflare` there (`CF_PAGES=1`). Headers of static
+files are set in `_headers`.

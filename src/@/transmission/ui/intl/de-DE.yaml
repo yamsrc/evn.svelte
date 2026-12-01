@@ -10,17 +10,10 @@ settings:
   expenses:
     description: Geteilte Ausgaben und Zahlungsaktivitäten
     title: Ausgaben
-  adventures:
-    title: Abenteuer
-    description: Abenteuerkosten und Mitglieder
 permission:
-  prompt: >-
-    Aktiviere Benachrichtigungen, um sofort über Ausgaben, Quittungen und andere
-    Aktivitäten informiert zu werden.
+  prompt: Aktiviere Benachrichtigungen, um sofort über Ausgaben, Quittungen und andere Aktivitäten informiert zu werden.
   button: Benachrichtigungen aktivieren
   dismiss: Schließen
-  dismissed: >-
-    Du kannst Benachrichtigungen jederzeit später in deinen Kontoeinstellungen
-    aktivieren.
+  dismissed: Du kannst Benachrichtigungen jederzeit später in deinen Kontoeinstellungen aktivieren.
   later: Später erledigen
   comment: Wir verwenden Benachrichtigungen nicht für Marketingzwecke.

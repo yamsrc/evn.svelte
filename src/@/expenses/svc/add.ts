@@ -1,7 +1,7 @@
 import { having, sync } from 'svas'
 import { account } from '@/iam'
-import { track } from '@/ga'
 import { internal } from './store'
+import * as report from './report'
 import * as net from './net'
 
 export async function add(properties: net.Post): Promise<net.Expense | Error> {
@@ -15,11 +15,7 @@ export async function add(properties: net.Post): Promise<net.Expense | Error> {
   if (expense instanceof Error) return expense
 
   sync(internal, expense)
-  track('expenses.created')
-
-  const receipt = expense.links?.some((link) => link.type === 'receipt') ?? false
-
-  if (receipt) track('receipts.completed')
+  report.created(expense.links?.some((link) => link.type === 'receipt') ?? false)
 
   return expense
 }

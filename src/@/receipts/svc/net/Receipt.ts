@@ -14,9 +14,9 @@ export interface Receipt {
   locked: boolean
   locker: string | null
   autolock?: string
-  _version: number
-  _created: number
-  _deleted?: number | null
+  VERSION: number
+  CREATED: number
+  DELETED?: number | null
 }
 
 export interface Link {

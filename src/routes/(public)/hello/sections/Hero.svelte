@@ -1,8 +1,8 @@
 <script lang="ts">
   import { ArrowRight } from '@lucide/svelte'
   import { cloudinary } from '@/media/ui'
-  import { track } from '@/ga'
   import { Button } from '$ui/button'
+  import { cta } from '../report'
   import { dict } from '../intl'
 </script>
 
@@ -33,7 +33,7 @@
     <Button
       href="/"
       size="lg"
-      onclick={() => track('hello.cta', { name: 'start-splitting' })}
+      onclick={() => cta('start-splitting')}
       class="mt-8 rounded-full bg-primary text-primary-foreground hover:bg-primary/90">
       {$dict.hero.startSplitting}
       <ArrowRight class="size-4" />

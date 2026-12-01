@@ -32,9 +32,6 @@ export type Dictionary = {
         save: string
         create: string
         slide: string
-        adventures: {
-          adventure: string
-        }
         expenses: {
           split: string
         }
@@ -220,10 +217,6 @@ export type Dictionary = {
         empty: string
       }
       dir: string
-      adventures: {
-        title: string
-        delete: string
-      }
       participants: {
         add: {
           button: string

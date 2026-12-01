@@ -114,7 +114,8 @@ app.addEventListener('fetch', (event) => {
     return
   }
 
-  if (dev || url.origin !== app.location.origin) return
+  // what the edge answers to this visitor now
+  if (dev || url.origin !== app.location.origin || url.pathname === '/geo') return
 
   async function respond() {
     const cache = await caches.open(CACHE)

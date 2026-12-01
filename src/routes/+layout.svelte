@@ -1,7 +1,6 @@
 <script lang="ts">
-  import { Tag, Manager } from '@/ga/ui'
-  import { pageview } from '@/ga'
   import { Background } from '@/app/ui'
+  import { Analytics, Consent } from '@/analytics/ui'
   import { navigate, suppressContextMenu } from '$lib/tools'
   import { dict } from '$lib/intl'
   import { meta } from '$config/configuration'
@@ -19,11 +18,7 @@
 
   onNavigate(navigate)
 
-  afterNavigate((nav) => {
-    track(nav, page.state)
-
-    if (nav.to) pageview(nav.to.url)
-  })
+  afterNavigate((nav) => track(nav, page.state))
 
   $effect(() => {
     document.dir = $dict.dir
@@ -58,10 +53,10 @@
   <meta name="twitter:image" content={image.url} />
 </svelte:head>
 
-<Tag />
-<Manager />
+<Analytics />
 
 <svelte:body oncontextmenu={suppressContextMenu} />
 
 <Background class="fixed inset-0 -z-50 pointer-events-none" />
 {@render children()}
+<Consent />

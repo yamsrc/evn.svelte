@@ -1,0 +1,18 @@
+title: 您的隐私选择
+manage: Cookie
+description: 我们使用 Cookie 来实现基本功能；经您同意后，还会与合作伙伴一起将 Cookie 用于分析和个性化广告。
+allow: 全部接受
+choose: 自定义
+choices: Cookie 设置
+choicesHint: 选择我们可以在您的设备上存储的内容。您可以随时更改此设置。
+necessary: 必要
+necessaryHint: 保持你的登录状态，并保障网站安全。始终开启。
+analytics: 分析
+analyticsHint: 衡量访问量和网站使用情况，以便我们改进网站。
+ads: 广告
+adsHint: 衡量广告效果并个性化广告，包括与我们的广告合作伙伴合作。
+save: 保存选择
+accept: 接受
+reject: 拒绝
+privacy: 隐私政策
+policy: /privacy/

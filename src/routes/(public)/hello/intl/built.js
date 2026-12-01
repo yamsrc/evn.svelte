@@ -62,10 +62,6 @@ export const dictionaries = {
         "invite": {
           "title": "أضِف الأصدقاء حتى لو لم يكونوا على Evnly",
           "body": "ما عندك تطبيق؟ ولا يهمك! ادعُ أي شخص عبر الرابط، ويقدر يشوف حصته فورًا. تقسيم الفواتير صار أسهل من أي وقت، حتى لأصحابك اللي لسه ما انضموا إلى Evnly."
-        },
-        "adventures": {
-          "title": "المغامرات",
-          "body": "المغامرات للذين يريدون تقاسم المصاريف بالتساوي — سواء كانت رحلة معًا، أو سهرة في المقهى، أو حتى نفقات المنزل المشتركة. مع Evnly، تتبع وتقسيم وتسوية الفواتير يصبح سهل جدًا حتى يدفع كل شخص حصته العادلة."
         }
       },
       "tryItNow": "جرّب الآن"
@@ -190,10 +186,6 @@ export const dictionaries = {
         "invite": {
           "title": "Füge Freunde hinzu, auch wenn sie nicht bei Evnly sind",
           "body": "Keine App? Kein Problem. Lade einfach jemanden per Link ein und er sieht sofort seinen Anteil. Rechnungen aufteilen war noch nie so einfach – selbst für Freunde, die Evnly noch nicht beigetreten sind."
-        },
-        "adventures": {
-          "title": "Abenteuer",
-          "body": "Abenteuer sind für alle, die gemeinsam alles gerecht teilen möchten – egal ob bei einer Reise, einem Abend in der Bar oder einfach bei gemeinsamen Haushaltsausgaben. Mit Evnly kannst du Rechnungen ganz einfach verfolgen, aufteilen und ausgleichen, damit jeder seinen gerechten Anteil bezahlt."
         }
       },
       "tryItNow": "Jetzt ausprobieren"
@@ -318,10 +310,6 @@ export const dictionaries = {
         "invite": {
           "title": "Add friends even if they’re not on Evnly",
           "body": "No app? No problem. Just invite anyone with a link and they can instantly see their share. Splitting bills has never been easier, even for friends who haven’t joined Evnly yet."
-        },
-        "adventures": {
-          "title": "Adventures",
-          "body": "Adventures are for those who want to split things evenly—whether it’s traveling together, a night out at the bar, or just sharing household bills. Evnly makes it super easy to track, split, and settle up so everyone pays their fair share."
         }
       },
       "tryItNow": "Try it now"
@@ -446,10 +434,6 @@ export const dictionaries = {
         "invite": {
           "title": "Añade amigos incluso si no están en Evnly",
           "body": "¿No tienes la app? ¡No pasa nada! Invita a cualquiera por enlace y podrá ver su parte al instante. Dividir cuentas nunca fue tan fácil, incluso para los amigos que aún no se han unido a Evnly."
-        },
-        "adventures": {
-          "title": "Aventuras",
-          "body": "Las aventuras son para quienes quieren gastar a partes iguales: ya sea un viaje juntos, una noche de copas o simplemente los gastos compartidos de casa. Con Evnly, llevar la cuenta, dividir y ajustar gastos es facilísimo para que todos paguen lo justo."
         }
       },
       "tryItNow": "Pruébalo ahora"
@@ -574,10 +558,6 @@ export const dictionaries = {
         "invite": {
           "title": "Ajoute des amis même s’ils ne sont pas sur Evnly",
           "body": "Pas d’appli ? Pas de souci. Invite qui tu veux par lien et ils verront leur part tout de suite. Partager l’addition n’a jamais été aussi simple, même pour les amis qui n’ont pas encore rejoint Evnly."
-        },
-        "adventures": {
-          "title": "Aventures",
-          "body": "Les aventures, c’est pour ceux qui veulent tout partager à parts égales — que ce soit un voyage ensemble, une soirée au bar ou simplement des dépenses à la maison. Avec Evnly, suivre, partager et régler les dépenses devient super simple, pour que chacun paie sa juste part."
         }
       },
       "tryItNow": "Essaye maintenant"
@@ -702,10 +682,6 @@ export const dictionaries = {
         "invite": {
           "title": "दोस्त जोड़ो, चाहे वे Evnly पर न हों",
           "body": "एप नहीं है? कोई बात नहीं! किसी को भी लिंक से बुलाओ, और वो तुरंत अपना शेयर देख सकते हैं। बिल बांटना कभी इतना आसान नहीं था, यहाँ तक कि उन दोस्तों के लिए भी जो अभी Evnly से नहीं जुड़े हैं।"
-        },
-        "adventures": {
-          "title": "साहसिक यात्राएँ",
-          "body": "मौज-मस्ती उन सबके लिए है जो बराबर खर्च करना चाहते हैं— चाहे एक साथ यात्रा हो, बार में रात बिताना हो या फिर घर के साझा खर्च। Evnly के साथ बिल ट्रैक करना, बाँटना और सेटल करना बेहद आसान है ताकि हर कोई अपनी सही हिस्सेदारी दे सके।"
         }
       },
       "tryItNow": "अभी आज़माएँ"
@@ -830,10 +806,6 @@ export const dictionaries = {
         "invite": {
           "title": "Aggiungi amici anche se non sono su Evnly",
           "body": "Nessuna app? Nessun problema. Invita chiunque con un link e potrà vedere subito la sua quota. Dividere le spese non è mai stato così facile, anche per gli amici che non hanno ancora aderito a Evnly."
-        },
-        "adventures": {
-          "title": "Avventure",
-          "body": "Le avventure sono per chi vuole dividere tutto equamente — che si tratti di un viaggio insieme, di una serata al bar o semplicemente delle spese di casa. Con Evnly, tenere traccia, dividere e saldare le spese è semplicissimo così ognuno paga la sua parte giusta."
         }
       },
       "tryItNow": "Provalo ora"
@@ -958,10 +930,6 @@ export const dictionaries = {
         "invite": {
           "title": "Evnlyを使っていない友達も追加できるよ",
           "body": "アプリがなくても大丈夫！リンクで誰でも招待できて、自分の分担額がすぐに見られます。Evnlyにまだ参加していない友だちでも、割り勘がこんなに簡単になりました。"
-        },
-        "adventures": {
-          "title": "アドベンチャー",
-          "body": "冒険は、みんなで平等に出し合いたい人のためのものです。それが一緒の旅行でも、バーでの夜遊びでも、ただ家計をシェアするだけでも。Evnlyなら、みんながきっちり割り勘できるよう、支払いの管理も分割も精算もすごく簡単です。"
         }
       },
       "tryItNow": "今すぐ試そう"
@@ -1086,10 +1054,6 @@ export const dictionaries = {
         "invite": {
           "title": "Evnly에 없더라도 친구를 추가해 보세요",
           "body": "앱이 없어도 문제없어! 링크로 누구나 초대하고 바로 자신의 몫을 확인할 수 있어. Evnly에 아직 가입하지 않은 친구들도 이제까지 이렇게 쉽게 더치페이 할 수 없었어."
-        },
-        "adventures": {
-          "title": "모험",
-          "body": "모험은 모두가 공평하게 나누고 싶은 사람들을 위한 거예요 — 함께 여행을 가거나, 바에서 밤을 보내거나, 그냥 집안 지출을 공유하는 것까지. Evnly와 함께라면, 비용을 추적하고, 나누고, 정산하는 게 정말 쉬워서 모두가 자기 몫을 정확하게 낼 수 있어요."
         }
       },
       "tryItNow": "지금 바로 체험하기"
@@ -1214,10 +1178,6 @@ export const dictionaries = {
         "invite": {
           "title": "Voeg vrienden toe, zelfs als ze niet op Evnly zitten",
           "body": "Geen app? Geen probleem. Nodig iedereen uit via een link en ze zien direct hun aandeel. Rekeningen splitsen was nog nooit zo makkelijk, zelfs voor vrienden die nog geen lid zijn van Evnly."
-        },
-        "adventures": {
-          "title": "Avonturen",
-          "body": "Avonturen zijn voor iedereen die alles eerlijk wil delen — of je nu samen op reis gaat, een avondje uit bent in de kroeg of gewoon huishoudelijke kosten deelt. Met Evnly is het super makkelijk om kosten bij te houden, te splitsen en af te rekenen zodat iedereen zijn eerlijke deel betaalt."
         }
       },
       "tryItNow": "Probeer het nu"
@@ -1342,10 +1302,6 @@ export const dictionaries = {
         "invite": {
           "title": "Добавляй друзей, даже если они не на Evnly",
           "body": "Нет приложения? Не проблема! Просто пригласи по ссылке — и человек сразу увидит свою долю. Делиться расходами никогда не было так просто, даже для тех, кто ещё не присоединился к Evnly."
-        },
-        "adventures": {
-          "title": "Приключения",
-          "body": "Приключения для тех, кто любит делить расходы поровну — будь то совместная поездка, вечер в баре или просто общие бытовые траты. С Evnly вести учёт, делить и закрывать счета проще простого — так что каждый платит свою честную долю."
         }
       },
       "tryItNow": "Попробуй сейчас"
@@ -1470,10 +1426,6 @@ export const dictionaries = {
         "invite": {
           "title": "Ongeza marafiki hata kama hawapo kwenye Evnly",
           "body": "Huna app? Hakuna shida! Mwalike mtu yeyote kwa link, na ataona sehemu yake papo hapo. Kugawana bili haijawahi kuwa rahisi hivi, hata kwa marafiki ambao bado hawajajiunga na Evnly."
-        },
-        "adventures": {
-          "title": "Matukio",
-          "body": "Mambo ya kuonja maisha ni kwa wale wanaopenda kugawana sawa — iwe ni safari pamoja, usiku bar, au kugawana gharama za nyumbani. Evnly inafanya iwe rahisi kabisa kufuatilia, kugawa na kulipia bili kwa haki ili kila mtu alipe sehemu yake stahiki."
         }
       },
       "tryItNow": "Jaribu sasa"
@@ -1598,10 +1550,6 @@ export const dictionaries = {
         "invite": {
           "title": "Arkadaşlarını, Evnly’de olmasalar bile ekle",
           "body": "Uygulama yok mu? Sorun değil! Herkesi linkle davet et, anında payını görebilirler. Fatura bölüşmek hiç bu kadar kolay olmamıştı, Evnly’ye henüz katılmamış arkadaşların için bile."
-        },
-        "adventures": {
-          "title": "Macera",
-          "body": "Macera; harcamaları eşit paylaşmak isteyenler için — ister birlikte bir yolculuk, ister bardaki bir gece ya da sadece paylaşılan ev masrafları olsun. Evnly ile faturaları takip etmek, bölüşmek ve hesabı kapatmak çok kolay; herkes adilce payını öder."
         }
       },
       "tryItNow": "Hemen dene"
@@ -1726,10 +1674,6 @@ export const dictionaries = {
         "invite": {
           "title": "Додавай друзів, навіть якщо вони не на Evnly",
           "body": "Немає додатку? Не проблема! Запроси кого завгодно за посиланням — і він одразу побачить свою частку. Ділити витрати ще ніколи не було так просто, навіть для друзів, які ще не приєдналися до Evnly."
-        },
-        "adventures": {
-          "title": "Пригоди",
-          "body": "Пригоди для тих, хто хоче ділити витрати порівну — чи це спільна подорож, вечір у барі, чи просто домашні витрати. З Evnly слідкувати, ділити й закривати рахунки легко, тож кожен платить свою справедливу частку."
         }
       },
       "tryItNow": "Спробуй зараз"
@@ -1854,10 +1798,6 @@ export const dictionaries = {
         "invite": {
           "title": "即使朋友不在Evnly，也可以添加好友",
           "body": "没有应用程序？没问题！通过链接邀请任何人，他们立刻就能看到自己的份额。即使是还没加入Evnly的朋友，AA分账也从未如此轻松。"
-        },
-        "adventures": {
-          "title": "冒险",
-          "body": "冒险属于那些想要平分支出的人——无论是一起旅行、酒吧夜晚，还是简单的家庭共享开销。Evnly 让账单记录、分摊和结算变得轻而易举，让每个人都能公平支付自己那一份。"
         }
       },
       "tryItNow": "立即试用"

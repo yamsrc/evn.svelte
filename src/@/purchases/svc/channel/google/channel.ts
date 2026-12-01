@@ -1,8 +1,8 @@
 import { get } from 'svelte/store'
 import { report } from '@/googleplay'
-import { track } from '@/ga'
 import { locale } from '$lib/intl'
 import { stores } from '$config'
+import { completed } from '../../report'
 import { toProducts } from './map'
 import type { Google, Product } from '../Channel'
 
@@ -86,7 +86,7 @@ export const google: Google = {
 
     await response.complete('success')
 
-    track('purchases.completed', { method: 'google' })
+    completed('google')
   },
 
   async restore(): Promise<void | Error> {

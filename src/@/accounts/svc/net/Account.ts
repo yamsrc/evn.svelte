@@ -19,6 +19,6 @@ export interface Account {
   overlord?: string | null
   premium?: number
   processor?: 'appstore' | 'stripe' | 'googleplay' | 'free'
-  _created: number
-  _version: number
+  CREATED: number
+  VERSION: number
 }

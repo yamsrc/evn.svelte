@@ -6,8 +6,8 @@ export interface Expense {
   participants: Record<string, Participant>
   extras: Extra[]
   attachments: string[]
-  _created: number
-  _version: number
+  CREATED: number
+  VERSION: number
   links?: Link[]
 }
 

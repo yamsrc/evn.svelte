@@ -1,0 +1,18 @@
+title: Tus opciones de privacidad
+manage: Cookies
+description: Utilizamos cookies para funciones esenciales y, con tu consentimiento, para análisis y publicidad personalizada con nuestros socios.
+allow: Aceptar todas
+choose: Personalizar
+choices: Configuración de cookies
+choicesHint: Elige qué podemos almacenar en tu dispositivo. Puedes cambiarlo en cualquier momento.
+necessary: Necesarias
+necessaryHint: Mantienen tu sesión iniciada y el sitio web seguro. Siempre activadas.
+analytics: Analíticas
+analyticsHint: Medir las visitas y cómo se utiliza el sitio web para poder mejorarlo.
+ads: Publicidad
+adsHint: Medir y personalizar anuncios, también con nuestros socios publicitarios.
+save: Guardar preferencias
+accept: Aceptar
+reject: Rechazar
+privacy: Política de privacidad
+policy: /privacy/

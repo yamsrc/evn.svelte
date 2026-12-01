@@ -23,7 +23,8 @@
 
     const identity = contact.identities.find((id) => id !== $account?.id)
 
-    if (identity) await goto(`/contacts/${identity}/`)
+    // the way back is not to the form
+    if (identity) await goto(`/contacts/${identity}/`, { replaceState: true })
   }
 </script>
 

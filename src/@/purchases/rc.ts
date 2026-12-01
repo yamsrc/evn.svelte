@@ -1,7 +1,7 @@
-import { track } from '@/ga'
 import { fragment, strip } from '$lib/tools'
 import { open, step } from './ui/store'
 import * as stripe from './svc/stripe'
+import { completed } from './svc/report'
 import { intent } from './svc/intent'
 
 export async function rc(): Promise<void> {
@@ -27,7 +27,7 @@ export async function rc(): Promise<void> {
     return
   }
 
-  track('purchases.completed', { method: 'stripe' })
+  completed('stripe')
   step.set('complete')
   open.set(true)
 }

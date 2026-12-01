@@ -5,11 +5,9 @@ account:
   content0: 所有権を取得するには、サインイン情報を設定してください。新しいアカウントは作成されません — このアカウントにアクセスできるようになるだけです。
   content1: 新しいアカウントは作成されません。このアカウントにアクセスして管理できるようになるだけです。
   conflict:
-    content0: >-
+    content0: |-
       !js
-
-      (name) =>
-      `${name}、このアカウントを承認するには、現在のアカウントからサインアウトし、新しいサインイン情報を設定する必要があります。`
+      (name) => `${name}、このアカウントを承認するには、現在のアカウントからサインアウトし、新しいサインイン情報を設定する必要があります。`
     content1: これでアカウントが統合されることはありません。新しいアカウントに切り替わります。
   switch: アカウントを切り替える
   expired:
@@ -50,33 +48,15 @@ group:
     title: |-
       !js
       (groupName) => `Evnlyで${groupName}に参加する`
-    description: >-
+    description: |-
       !js
-
-      (names) => `${new Intl.ListFormat("ja", { style: "long", type:
-      "conjunction" }).format(names)}と費用を分割する`
+      (names) => `${new Intl.ListFormat("ja", { style: "long", type: "conjunction" }).format(names)}と費用を分割する`
   dialog:
     title: |-
       !js
       (groupname) => `${groupname}に参加する`
     join: 参加する
     decline: 辞退する
-adventures:
-  og:
-    title: |-
-      !js
-      (title) => `Evnlyで${title}に参加しよう`
-    description: 冒険の費用をみんなで分けて、公平に管理しよう — Evnlyで一緒に。
-  dialog:
-    title: |-
-      !js
-      (title) => `${title}に参加`
-    join: 参加
-    decline: 無視
-    description: |-
-      !js
-      (name, gender) => `${name}が冒険にあなたを招待しています`
-    heading: 冒険への招待
 receipts:
   og:
     title: |-

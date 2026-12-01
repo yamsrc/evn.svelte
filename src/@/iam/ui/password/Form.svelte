@@ -38,6 +38,7 @@
     busy = false
 
     if (result instanceof Error) shake()
+    else if (account !== undefined) oncreate?.(account)
   }
 
   async function verifyPassword() {
@@ -82,22 +83,26 @@
 
     busy = true
 
-    const echo = await iam.otp.verify(username, otp)
+    const result =
+      account === undefined
+        ? await verifyCode()
+        : await iam.otp.confirm(account.id, username, otp)
 
     busy = false
 
-    if (echo instanceof Error) {
-      shake()
+    if (result instanceof Error) shake()
+    else if (account !== undefined) oncreate?.(account)
+  }
 
-      return
-    }
+  async function verifyCode() {
+    const echo = await iam.otp.verify(username, otp)
+
+    if (echo instanceof Error) return echo
 
     const response = meta(echo)
 
     if (response?.status === 201) oncreate?.(echo)
-    else if (account === undefined) onauthenticate?.('password')
-
-    return echo
+    else onauthenticate?.('password')
   }
 
   function shake() {

@@ -29,24 +29,6 @@ type Payloads = Constrain<{
       balance: number
     }
   }
-  adventures: {
-    joined: {
-      title: string
-      identities: string[]
-    }
-    expense: {
-      title: string
-      expense: {
-        id: string
-        title: string
-        location?: string
-        date: string
-        amount: number
-        payer: string
-        attachments: string[]
-      }
-    }
-  }
   receipts: {
     joined: {
       id: string
@@ -69,9 +51,9 @@ type Base<D extends Domain, E extends Event<D>> = {
   domain: D
   event: E
   key: string
-  _created: number
-  _version: number
-  _deleted?: number | null
+  CREATED: number
+  VERSION: number
+  DELETED?: number | null
 }
 
 type Entry<D extends Domain, E extends Event<D>> = Expand<

@@ -12,13 +12,18 @@
   let { account, code, accepted = $bindable(false), error = $bindable(false) }: Props = $props()
 
   let open = $state(true)
+  let busy = $state(false)
 
   async function onclick() {
-    open = false
+    busy = true
 
     logout()
 
     const ok = await codes.verify(account.id, code)
+
+    // the form under the dialog adds a credential to the account, so it waits for the code to
+    // sign in to it: what is submitted before is lost
+    open = false
 
     if (ok !== true) error = true
     else accepted = true
@@ -53,7 +58,7 @@
       >
         {$dict.actions.discard}
       </AlertDialog.Cancel>
-      <Button id="join-accounts-accept-button" size="lg" class="flex-1" {onclick}>
+      <Button id="join-accounts-accept-button" size="lg" class="flex-1" disabled={busy} {onclick}>
         {#if $authenticated}
           {$dict.account.switch}
         {:else}

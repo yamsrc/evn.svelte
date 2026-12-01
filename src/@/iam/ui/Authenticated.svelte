@@ -1,5 +1,14 @@
 <script lang="ts">
-  import { authenticated, greeting, account as iam, method, processing } from '@/iam'
+  import {
+    account as iam,
+    authenticated,
+    greeting,
+    loggedIn,
+    method,
+    processing,
+    signedUp,
+    type Method,
+  } from '@/iam'
   import { cn } from '$lib/utils'
   import { inApp } from '$lib/tools'
   import { locales } from '$lib/intl'
@@ -10,13 +19,24 @@
   import InApp from './InApp.svelte'
   import Authentication from './Authentication.svelte'
   import type { Props } from './Authenticated'
+  import type { AccountLike } from './AccountLike'
 
   const { children, screen, account, oidc, oncreate, onauthenticate }: Props = $props()
+
+  function created(account: AccountLike, method: Method) {
+    signedUp(method)
+    oncreate?.(account, method)
+  }
+
+  function verified(method: Method) {
+    loggedIn(method)
+    onauthenticate?.(method)
+  }
 </script>
 
 {#snippet authentication()}
   {#if $iam}
-    <Refresh account={$iam} method={$method} {onauthenticate} />
+    <Refresh account={$iam} method={$method} onauthenticate={verified} />
   {:else if inApp}
     <InApp />
   {:else}
@@ -24,8 +44,8 @@
       class={cn('scale-0 transition-transform', browser && 'scale-100')}
       {account}
       {oidc}
-      {oncreate}
-      {onauthenticate}
+      oncreate={created}
+      onauthenticate={verified}
     />
   {/if}
 {/snippet}
