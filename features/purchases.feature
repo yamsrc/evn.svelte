@@ -1,7 +1,8 @@
 Feature: Purchases
 
   Scenario: Web paywall shows Stripe plans and subscribe redirects to checkout
-    Given new account
+    Given Stripe has products
+    And new account
     And Stripe checkout is not loaded
     When I tap 'header-me-button'
     And I tap 'app-wallpaper-picture-tab'
@@ -15,7 +16,8 @@ Feature: Purchases
     Then the browser is redirected to Stripe checkout
 
   Scenario: Returning from a cancelled Stripe checkout reopens the offer
-    Given new account
+    Given Stripe has products
+    And new account
     When path '/contacts/#checkout=cancel'
     Then 'purchases-products' is visible
 
