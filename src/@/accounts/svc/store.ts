@@ -18,6 +18,6 @@ if (browser)
 
     const me = account.extract()
 
-    if (me?.id === value.id && (me._version === undefined || (value._version !== undefined && value._version > me._version)))
+    if (me?.id === value.id && (me.VERSION === undefined || (value.VERSION !== undefined && value.VERSION > me.VERSION)))
       update(value)
   })

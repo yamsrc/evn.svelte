@@ -26,10 +26,7 @@ export const managed = {
 }
 
 export const echo = {
-  get: (authorization: string) => accounts.json('echo', {
-    headers: { authorization },
-    credentials: 'include',
-  }),
+  get: (authorization: string) => accounts.json('echo', { headers: { authorization } }),
 }
 
 export const pictures = {

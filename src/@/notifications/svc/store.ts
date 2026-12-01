@@ -19,7 +19,7 @@ export const notifications = collection<Notification>({
 export const looking = writable<Scope | null>(null)
 
 events.on('default.notifications.sync', (notification) => {
-  const unseen = notification._deleted === null || notification._deleted === undefined
+  const unseen = notification.DELETED === null || notification.DELETED === undefined
   const scope = extract(looking)
   const matching = scope !== null && notification.domain === scope.domain && notification.key === scope.key
 

@@ -25,7 +25,7 @@
     key: string,
     ...args: [PayloadOf<D, E>] extends [never] ? [] : [PayloadOf<D, E>]
   ): Of<D, E> {
-    const base = { id, identity, domain, event, key, _created: Date.now(), _version: VERSION }
+    const base = { id, identity, domain, event, key, CREATED: Date.now(), VERSION }
     const payload = args[0]
 
     return (payload ? { ...base, payload } : base) as Of<D, E>

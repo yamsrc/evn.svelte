@@ -27,7 +27,7 @@
 
     busy = false
 
-    if (res instanceof Error) error = res.message
+    if (res instanceof Error) error = res.cause.code ?? res.code.toString()
     else created = res
   }
 </script>

@@ -1,5 +1,4 @@
 import { having } from 'svas'
-import { meta } from '@toa.io/origin'
 import { account } from '@/iam'
 import { track } from '@/ga'
 import { permission, subscribed } from './store'
@@ -14,12 +13,8 @@ export async function subscribe(): Promise<void | Error> {
   const me = await having(account)
   const result = await net.subscribe(me.id, input)
 
-  if (result instanceof Error) {
-    const response = meta(result.cause ?? result)
-
-    if (response?.status !== 422)
-      return result
-  }
+  // refused where the endpoint is subscribed already
+  if (result instanceof Error && result.code !== 422) return result
 
   permission.set(await channel!.permission())
   subscribed.set(true)

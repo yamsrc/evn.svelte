@@ -3,6 +3,6 @@ export interface Contact {
   identities: [string, string]
   balance: number
   balances?: Record<string, number>
-  _created: number
-  _version: number
+  CREATED: number
+  VERSION: number
 }

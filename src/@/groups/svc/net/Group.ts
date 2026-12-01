@@ -5,6 +5,6 @@ export interface Group {
   identities: string[]
   reduction?: boolean
   balances?: Record<string, number>
-  _created: number
-  _version: number
+  CREATED: number
+  VERSION: number
 }

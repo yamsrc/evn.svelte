@@ -1,6 +1,6 @@
 export interface Favorite {
   id: string
   favorite: string
-  _created: number
-  _version: number
+  CREATED: number
+  VERSION: number
 }

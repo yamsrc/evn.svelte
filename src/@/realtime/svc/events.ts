@@ -26,7 +26,13 @@ export type Message = {
     event: E
     data: Events[E]
   }
-}[keyof Events]
+}[keyof Events] | Token
+
+/** What the stream is resumed from */
+export interface Token {
+  event: 'token'
+  data: string
+}
 
 export const events = mitt<Events & { heartbeat: undefined }>()
 

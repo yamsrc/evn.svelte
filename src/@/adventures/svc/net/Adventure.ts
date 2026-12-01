@@ -18,8 +18,8 @@ export interface Adventure {
   archived: boolean
   archivedAt: number | null
   archivator?: string
-  _created: number
-  _version: number
+  CREATED: number
+  VERSION: number
 }
 
 export interface Invitation {

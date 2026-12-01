@@ -18,14 +18,14 @@ export function sync(receipt: receipts.Receipt): void {
   if (stored.id !== receipt.id)
     store.set({
       id: receipt.id,
-      version: receipt._version,
+      version: receipt.VERSION,
       identities: receipt.identities,
       items: toMap(receipt.items),
       extras: receipt.extras,
       persistent: toClaims(receipt.items),
       transient: {},
     })
-  else if (stored.version <= receipt._version)
+  else if (!(stored.version > receipt.VERSION)) // a receipt persisted before the rename has no VERSION
     store.update((state) => {
       merge(state, receipt)
 
@@ -53,7 +53,7 @@ function toMap(items: Item[]): Record<string, Item> {
  * Merge a receipt into the store
  */
 function merge(state: State, receipt: receipts.Receipt): void {
-  state.version = receipt._version
+  state.version = receipt.VERSION
   state.identities = receipt.identities
   state.items = toMap(receipt.items)
   state.extras = receipt.extras
