@@ -1,0 +1,18 @@
+title: プライバシーに関する選択
+manage: クッキー
+description: 当社は、必須機能のためにCookieを使用し、お客様の同意がある場合には、パートナーとともに分析およびパーソナライズされた広告のためにもCookieを使用します。
+allow: すべて許可
+choose: カスタマイズ
+choices: Cookie の設定
+choicesHint: お使いのデバイスに保存してよい項目を選択してください。この設定はいつでも変更できます。
+necessary: 必須
+necessaryHint: ログイン状態を保ち、サイトの安全性を守ります。常に有効です。
+analytics: 分析
+analyticsHint: 訪問数やサイトの利用状況を測定し、改善に役立てます。
+ads: 広告
+adsHint: 広告パートナーとの連携を含め、広告の効果測定とパーソナライズを行います。
+save: 選択内容を保存
+accept: 同意する
+reject: 拒否する
+privacy: プライバシーポリシー
+policy: /privacy/

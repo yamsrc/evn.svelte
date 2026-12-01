@@ -339,3 +339,4 @@ mounts:
   templates: ../../@/expenses.templates/ui/intl
   hello: ../../routes/(public)/hello/intl
   codes: ../../@/codes/ui/intl
+  analytics: ../../@/analytics/ui/intl

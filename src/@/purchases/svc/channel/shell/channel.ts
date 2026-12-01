@@ -1,8 +1,8 @@
 import { shell } from '@/shell'
-import { track } from '@/ga'
 import { report, restore } from '@/appstore'
 import { convert, toUuid } from '$lib/tools'
 import { toProducts } from '../apple/map'
+import { completed } from '../../report'
 import type { Apple, Product } from '../Channel'
 
 const IDS = ['premium_monthly', 'premium_yearly']
@@ -59,7 +59,7 @@ export const bridge: Apple = {
 
     if (id !== null) shell.purchases.finish(id)
 
-    track('purchases.completed', { method: 'ios' })
+    completed('ios')
   },
 
   async restore(): Promise<void | Error> {

@@ -1,5 +1,6 @@
 <script lang="ts">
   import { Section } from '@/app/ui'
+  import { Manage } from '@/analytics/ui'
   import { Return } from '$com/shell'
 </script>
 
@@ -7,7 +8,7 @@
   <div class="max-w-none">
     <h1 class="text-3xl font-bold mb-6">Privacy Policy</h1>
 
-    <p class="text-sm text-muted-foreground mb-8">Last updated: June 9, 2026</p>
+    <p class="text-sm text-muted-foreground mb-8">Last updated: December 1, 2026</p>
 
     <section class="mb-8">
       <h2 class="text-2xl font-semibold mb-4">Introduction</h2>
@@ -125,10 +126,65 @@
 
     <section class="mb-8">
       <h2 class="text-2xl font-semibold mb-4">Analytics</h2>
+      <p class="mb-4">We use analytics to understand how the App is used and to improve it.</p>
+
+      <h3 class="text-xl font-semibold mb-3">Our own analytics</h3>
+      <p class="mb-4">The App reports to our own servers what is done in it:</p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>The pages you open and leave, by their address without its parameters</li>
+        <li>
+          That you did one of these: signed up or signed in and by which method, started the demo, added a
+          contact, created a group or an expense, uploaded a receipt or made an expense of it, saw the offer of
+          Premium or bought it, answered the request for notifications, followed a button of our landing page,
+          saw or answered the cookie settings
+        </li>
+        <li>The campaign named in the link that brought you</li>
+        <li>An identifier of the session and, once you are signed in, of your account</li>
+        <li>
+          What the request tells: the network of your IP address, the country, the browser, the system and the
+          kind of device
+        </li>
+      </ul>
       <p class="mb-4">
-        We use analytics to understand aggregate usage and improve the App. We do not use advertising
-        trackers.
+        These reports never carry names, email addresses, titles, comments, pictures or amounts.
       </p>
+
+      <h3 class="text-xl font-semibold mb-3">Google</h3>
+      <p class="mb-4">
+        We also use Google Tag Manager and Google Analytics, which receive the same events. Until you allow
+        analytics, they store nothing on your device and receive only reports without cookies. We show no
+        advertisements in the App. If you allow advertising, Google may use its cookies to measure the
+        advertisements that brought you to us, and we record the identifier of the click on them.
+      </p>
+
+      <h3 class="text-xl font-semibold mb-3">Your consent and what is kept on your device</h3>
+      <p class="mb-4">
+        In the European Economic Area, the United Kingdom and Switzerland, and where we cannot tell the country,
+        we ask before anything that is not necessary is kept on your device. Elsewhere analytics and advertising
+        are on until you turn them off. The country is known from your IP address.
+      </p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>
+          <strong>Necessary:</strong>
+          your sign-in, settings, the data the App shows, and your choice here, which is kept for a year
+        </li>
+        <li>
+          <strong>Analytics, if allowed:</strong>
+          an identifier of your browser, one of the visit that ends after 30 minutes without activity, and the
+          cookies of Google Analytics
+        </li>
+        <li>
+          <strong>Advertising, if allowed:</strong>
+          the advertising cookies of Google
+        </li>
+      </ul>
+      <p class="mb-4">
+        Without your consent to analytics, our own reports are still sent, but nothing is kept on your device:
+        one visit cannot be told to be of the same browser as another, unless you are signed in. In the iOS app,
+        neither analytics nor advertising keeps anything on your device.
+      </p>
+      <p class="mb-4">You can change your choice at any time:</p>
+      <Manage />
     </section>
 
     <section class="mb-8">

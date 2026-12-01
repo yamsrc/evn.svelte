@@ -1,7 +1,7 @@
 import { having } from 'svas'
 import { account } from '@/iam'
-import { track } from '@/ga'
 import { permission, subscribed } from './store'
+import { answered } from './report'
 import * as net from './net'
 import { channel } from './channel'
 
@@ -25,13 +25,7 @@ export async function request(): Promise<void> {
 
   permission.set(result)
 
-  if (result !== 'granted') {
-    track('transmission.denied', { channel: channel!.name })
+  answered(result === 'granted', channel!.name)
 
-    return
-  }
-
-  track('transmission.granted', { channel: channel!.name })
-
-  await subscribe()
+  if (result === 'granted') await subscribe()
 }

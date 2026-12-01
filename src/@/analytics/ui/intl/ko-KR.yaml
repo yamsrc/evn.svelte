@@ -1,0 +1,18 @@
+title: 개인정보 보호 선택 사항
+manage: 쿠키
+description: 당사는 필수 기능을 위해 쿠키를 사용하며, 동의하신 경우 파트너와 함께 분석 및 개인 맞춤 광고에도 쿠키를 사용합니다.
+allow: 모두 허용
+choose: 맞춤 설정
+choices: 쿠키 설정
+choicesHint: 기기에 저장해도 되는 항목을 선택하세요. 이 설정은 언제든지 변경할 수 있습니다.
+necessary: 필수
+necessaryHint: 로그인 상태를 유지하고 사이트를 안전하게 보호합니다. 항상 켜져 있습니다.
+analytics: 분석
+analyticsHint: 방문 수와 사이트 이용 방식을 측정하여 사이트를 개선합니다.
+ads: 광고
+adsHint: 광고 파트너와의 협력을 포함해 광고 성과를 측정하고 맞춤화합니다.
+save: 선택 사항 저장
+accept: 동의
+reject: 거부
+privacy: 개인정보 처리방침
+policy: /privacy/

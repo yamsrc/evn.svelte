@@ -1,7 +1,7 @@
 import { having, sync } from 'svas'
 import { account } from '@/iam'
-import { track } from '@/ga'
 import { internal } from './store'
+import * as report from './report'
 import * as net from './net'
 
 /**
@@ -15,7 +15,7 @@ export async function create(properties: net.Initial): Promise<net.Group | Error
   if (group instanceof Error) return group
 
   sync(internal, group)
-  track('groups.created')
+  report.created()
 
   return group
 }

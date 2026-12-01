@@ -8,6 +8,7 @@
   import { Promo } from '@/codes/ui'
   import { Section, Update, Header, Wallpaper, Action } from '@/app/ui'
   import { updateAvailable } from '@/app'
+  import { Manage } from '@/analytics/ui'
   import { Cosmetics, Delete, Grammar, Language } from '@/accounts/ui'
   import { premium } from '@/accounts'
   import { Spinner } from '$ui/spinner'
@@ -120,6 +121,7 @@
           class="flex-row-reverse flex-1 font-normal" />
         <Delete class="py-0 underline underline-offset-3 font-normal flex-1" ondelete={getout} />
       </div>
+      <div class="flex justify-center"><Manage /></div>
       {#if $updateAvailable}
         <div class="px-2">
           <Update variant="outline" size="sm" class="group min-w-20">

@@ -1,8 +1,8 @@
 <script lang="ts">
   import Download from '@lucide/svelte/icons/download'
-  import { track } from '@/ga'
   import Section from '@/app/ui/Section.svelte'
   import { Button } from '$ui/button'
+  import { cta } from '../report'
   import { dict } from '../intl'
 </script>
 
@@ -21,7 +21,7 @@
 
     <Button
       href="#download"
-      onclick={() => track('hello.cta', { name: 'install-app' })}
+      onclick={() => cta('install-app')}
       class="rounded-full bg-primary text-primary-foreground hover:bg-primary/90">
       {$dict.header.installApp}
       <Download class="size-4" />

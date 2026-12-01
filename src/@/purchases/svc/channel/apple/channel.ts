@@ -1,7 +1,7 @@
 import { having, once, value } from 'svas'
-import { track } from '@/ga'
 import { report, restore as restoreReceipts } from '@/appstore'
 import { cap, toUuid } from '$lib/tools'
+import { completed } from '../../report'
 import { toProducts } from './map'
 import type { Apple, Product } from '../Channel'
 import type { AppleProduct } from './Apple'
@@ -199,7 +199,7 @@ export const apple: Apple = {
 
     if (result instanceof Error) return result
 
-    track('purchases.completed', { method: 'ios' })
+    completed('ios')
   },
 
   async restore(): Promise<void | Error> {

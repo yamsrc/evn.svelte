@@ -38,6 +38,7 @@
     busy = false
 
     if (result instanceof Error) shake()
+    else if (account !== undefined) oncreate?.(account)
   }
 
   async function verifyPassword() {
@@ -90,6 +91,7 @@
     busy = false
 
     if (result instanceof Error) shake()
+    else if (account !== undefined) oncreate?.(account)
   }
 
   async function verifyCode() {

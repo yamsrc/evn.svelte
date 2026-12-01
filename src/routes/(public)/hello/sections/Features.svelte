@@ -2,7 +2,7 @@
   import Users from '@lucide/svelte/icons/users'
   import UserPlus from '@lucide/svelte/icons/user-plus'
   import { cloudinary } from '@/media/ui'
-  import { track, type HelloCta } from '@/ga'
+  import { cta, type HelloCta } from '../report'
   import { dict } from '../intl'
 
   const cardDefs: {
@@ -79,7 +79,7 @@
           <div>
             <a
               href="#download"
-              onclick={() => track('hello.cta', { name })}
+              onclick={() => cta(name)}
               class="inline-flex items-center rounded-full border border-neutral-900 px-5 py-2 font-medium hover:bg-neutral-900 hover:text-white transition-colors">
               {$dict.features.tryItNow}
             </a>
