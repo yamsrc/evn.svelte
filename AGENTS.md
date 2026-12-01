@@ -129,7 +129,7 @@ npx play features/favorites.feature
 npx play features/favorites.feature --grep "scenario name"
 
 # Run against production
-BASE_URL=https://evnapp.com npx play
+BASE_URL=https://evnly.com npx play
 ```
 
 ### Best Practices
