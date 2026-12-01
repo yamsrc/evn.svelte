@@ -10,17 +10,10 @@ settings:
   expenses:
     description: Gastos compartidos y actividad de dinero
     title: Gastos
-  adventures:
-    title: Aventuras
-    description: Gastos de aventura y miembros
 permission:
-  prompt: >-
-    Activa las notificaciones para recibir actualizaciones instantáneas sobre
-    gastos, recibos y otras actividades.
+  prompt: Activa las notificaciones para recibir actualizaciones instantáneas sobre gastos, recibos y otras actividades.
   button: Activar notificaciones
   dismiss: Descartar
-  dismissed: >-
-    Siempre puedes activar las notificaciones más tarde en la configuración de
-    tu cuenta.
+  dismissed: Siempre puedes activar las notificaciones más tarde en la configuración de tu cuenta.
   later: Hazlo más tarde
   comment: No usamos las notificaciones con fines de marketing.

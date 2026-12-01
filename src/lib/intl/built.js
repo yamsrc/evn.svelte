@@ -26,9 +26,6 @@ export const dictionaries = {
       "save": "حفظ",
       "create": "إنشاء",
       "slide": "اسحب",
-      "adventures": {
-        "adventure": "ابدأ المغامرة"
-      },
       "expenses": {
         "split": "تقسيم"
       },
@@ -214,10 +211,6 @@ export const dictionaries = {
       "empty": "لم يتم العثور على نتائج"
     },
     "dir": "rtl",
-    "adventures": {
-      "title": "مغامرات",
-      "delete": "اضغط مطولًا للحذف"
-    },
     "participants": {
       "add": {
         "button": "إضافة المشاركين"
@@ -261,9 +254,6 @@ export const dictionaries = {
       "save": "Speichern",
       "create": "Erstellen",
       "slide": "Wischen",
-      "adventures": {
-        "adventure": "Abenteuer starten"
-      },
       "expenses": {
         "split": "Aufteilen"
       },
@@ -449,10 +439,6 @@ export const dictionaries = {
       "empty": "Keine Ergebnisse gefunden"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "Abenteuer",
-      "delete": "Zum Löschen gedrückt halten"
-    },
     "participants": {
       "add": {
         "button": "Teilnehmende hinzufügen"
@@ -496,9 +482,6 @@ export const dictionaries = {
       "save": "Save",
       "create": "Create",
       "slide": "Swipe",
-      "adventures": {
-        "adventure": "Start Adventure"
-      },
       "expenses": {
         "split": "Split"
       },
@@ -684,10 +667,6 @@ export const dictionaries = {
       "empty": "No results found"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "Adventures",
-      "delete": "Hold to delete"
-    },
     "participants": {
       "add": {
         "button": "Add participants"
@@ -731,9 +710,6 @@ export const dictionaries = {
       "save": "Guardar",
       "create": "Crear",
       "slide": "Desliza",
-      "adventures": {
-        "adventure": "Comenzar aventura"
-      },
       "expenses": {
         "split": "Dividir"
       },
@@ -919,10 +895,6 @@ export const dictionaries = {
       "empty": "No se encontraron resultados"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "Aventuras",
-      "delete": "Mantén pulsado para borrar"
-    },
     "participants": {
       "add": {
         "button": "Agregar participantes"
@@ -966,9 +938,6 @@ export const dictionaries = {
       "save": "Enregistrer",
       "create": "Créer",
       "slide": "Balaye",
-      "adventures": {
-        "adventure": "Commencer l’aventure"
-      },
       "expenses": {
         "split": "Partager"
       },
@@ -1154,10 +1123,6 @@ export const dictionaries = {
       "empty": "Aucun résultat trouvé"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "Aventures",
-      "delete": "Maintiens pour supprimer"
-    },
     "participants": {
       "add": {
         "button": "Ajouter des participants"
@@ -1201,9 +1166,6 @@ export const dictionaries = {
       "save": "सहेजें",
       "create": "सृजन करें",
       "slide": "स्वाइप करें",
-      "adventures": {
-        "adventure": "साहसिक यात्रा शुरू करें"
-      },
       "expenses": {
         "split": "विभाजित करें"
       },
@@ -1389,10 +1351,6 @@ export const dictionaries = {
       "empty": "कोई परिणाम नहीं मिला"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "साहसिक यात्राएँ",
-      "delete": "हटाने के लिए दबाकर रखें"
-    },
     "participants": {
       "add": {
         "button": "प्रतिभागी जोड़ें"
@@ -1436,9 +1394,6 @@ export const dictionaries = {
       "save": "Salva",
       "create": "Crea",
       "slide": "Scorri",
-      "adventures": {
-        "adventure": "Inizia l’avventura"
-      },
       "expenses": {
         "split": "Dividi"
       },
@@ -1624,10 +1579,6 @@ export const dictionaries = {
       "empty": "Nessun risultato trovato"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "Avventure",
-      "delete": "Tieni premuto per eliminare"
-    },
     "participants": {
       "add": {
         "button": "Aggiungi partecipanti"
@@ -1671,9 +1622,6 @@ export const dictionaries = {
       "save": "保存",
       "create": "作成",
       "slide": "スワイプ",
-      "adventures": {
-        "adventure": "冒険を始める"
-      },
       "expenses": {
         "split": "割り勘"
       },
@@ -1859,10 +1807,6 @@ export const dictionaries = {
       "empty": "結果が見つかりませんでした"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "冒険",
-      "delete": "長押しで削除"
-    },
     "participants": {
       "add": {
         "button": "参加者を追加"
@@ -1906,9 +1850,6 @@ export const dictionaries = {
       "save": "저장",
       "create": "생성",
       "slide": "스와이프",
-      "adventures": {
-        "adventure": "모험 시작하기"
-      },
       "expenses": {
         "split": "나누기"
       },
@@ -2094,10 +2035,6 @@ export const dictionaries = {
       "empty": "결과를 찾을 수 없습니다"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "모험",
-      "delete": "길게 눌러서 삭제"
-    },
     "participants": {
       "add": {
         "button": "참가자 추가"
@@ -2141,9 +2078,6 @@ export const dictionaries = {
       "save": "Opslaan",
       "create": "Aanmaken",
       "slide": "Veeg",
-      "adventures": {
-        "adventure": "Avontuur starten"
-      },
       "expenses": {
         "split": "Splitsen"
       },
@@ -2329,10 +2263,6 @@ export const dictionaries = {
       "empty": "Geen resultaten gevonden"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "Avonturen",
-      "delete": "Vasthouden om te verwijderen"
-    },
     "participants": {
       "add": {
         "button": "Deelnemers toevoegen"
@@ -2376,9 +2306,6 @@ export const dictionaries = {
       "save": "Сохранить",
       "create": "Создать",
       "slide": "Смахни",
-      "adventures": {
-        "adventure": "Начать приключение"
-      },
       "expenses": {
         "split": "Разделить"
       },
@@ -2564,10 +2491,6 @@ export const dictionaries = {
       "empty": "Результаты не найдены"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "Приключения",
-      "delete": "Удерживай, чтобы удалить"
-    },
     "participants": {
       "add": {
         "button": "Добавить участников"
@@ -2611,9 +2534,6 @@ export const dictionaries = {
       "save": "Hifadhi",
       "create": "Unda",
       "slide": "Pangusa",
-      "adventures": {
-        "adventure": "Anza safari"
-      },
       "expenses": {
         "split": "Gawanya"
       },
@@ -2799,10 +2719,6 @@ export const dictionaries = {
       "empty": "Hakuna matokeo yaliyopatikana"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "Matukio",
-      "delete": "Shikilia ili uondoe"
-    },
     "participants": {
       "add": {
         "button": "Ongeza washiriki"
@@ -2846,9 +2762,6 @@ export const dictionaries = {
       "save": "Kaydet",
       "create": "Oluştur",
       "slide": "Kaydır",
-      "adventures": {
-        "adventure": "Macera Başlat"
-      },
       "expenses": {
         "split": "Böl"
       },
@@ -3034,10 +2947,6 @@ export const dictionaries = {
       "empty": "Sonuç bulunamadı"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "Macera",
-      "delete": "Silmek için basılı tut"
-    },
     "participants": {
       "add": {
         "button": "Katılımcı ekle"
@@ -3081,9 +2990,6 @@ export const dictionaries = {
       "save": "Зберегти",
       "create": "Створити",
       "slide": "Змахни",
-      "adventures": {
-        "adventure": "Розпочати пригоду"
-      },
       "expenses": {
         "split": "Розділити"
       },
@@ -3269,10 +3175,6 @@ export const dictionaries = {
       "empty": "Результатів не знайдено"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "Пригоди",
-      "delete": "Утримуй, щоб видалити"
-    },
     "participants": {
       "add": {
         "button": "Додати учасників"
@@ -3316,9 +3218,6 @@ export const dictionaries = {
       "save": "保存",
       "create": "创建",
       "slide": "滑动",
-      "adventures": {
-        "adventure": "开始冒险"
-      },
       "expenses": {
         "split": "分摊"
       },
@@ -3504,10 +3403,6 @@ export const dictionaries = {
       "empty": "未找到结果"
     },
     "dir": "ltr",
-    "adventures": {
-      "title": "冒险",
-      "delete": "长按删除"
-    },
     "participants": {
       "add": {
         "button": "添加参与者"

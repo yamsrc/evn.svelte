@@ -48,10 +48,6 @@ inputs:
       input: Create
     slide:
       input: Смахни
-    adventures:
-      adventure:
-        input: Start Adventure
-        context: Button label
     expenses:
       split:
         input: Split
@@ -299,12 +295,6 @@ inputs:
       input: No results found
   dir:
     input: ltr
-  adventures:
-    title:
-      input: Adventures
-    delete:
-      input: Hold to delete
-      context: button label
   participants:
     add:
       button:
@@ -345,8 +335,8 @@ mounts:
   transmission: ../../@/transmission/ui/intl
   groups: ../../@/groups/ui/intl
   receipts: ../../@/receipts/ui/intl
-  adventures: ../../@/adventures/ui/intl
   purchases: ../../@/purchases/ui/intl
   templates: ../../@/expenses.templates/ui/intl
   hello: ../../routes/(public)/hello/intl
   codes: ../../@/codes/ui/intl
+  analytics: ../../@/analytics/ui/intl

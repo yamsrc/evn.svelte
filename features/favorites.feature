@@ -11,8 +11,8 @@ Feature: Favorites
     Then 'favorites-list' is visible
     And 'favorites-list-content' contains that name
     When I tap first item of 'favorites-list-content'
-    Then the page is loaded
-    And input 'app-cosmetics-name-input' contains that name
+    Then 'groups-view-settings-button' is visible
+    And the page contains that name
 
   Scenario: Toggle contact favorite
     Given new account

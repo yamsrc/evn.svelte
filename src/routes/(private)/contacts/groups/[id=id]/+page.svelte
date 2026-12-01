@@ -7,6 +7,7 @@
   import { account } from '@/iam'
   import { Details } from '@/groups/ui'
   import { groups } from '@/groups'
+  import { Toggle as Favorite } from '@/favorites/ui'
   import { CreateAction } from '@/expenses/ui'
   import { expenses, numbers, type Expense } from '@/expenses'
   import { Header, Section, actionVariants } from '@/app/ui'
@@ -55,6 +56,7 @@
           <Header.Root>
             <Header.Title>{group.title ?? group.name}</Header.Title>
             <Header.Actions>
+              <Favorite {id} type="group" />
               <Header.Button
                 id="groups-view-settings-button"
                 href={`/contacts/groups/editor/${id}/`}>

@@ -1,6 +1,6 @@
 import { having } from 'svas'
 import { account, update as updateMe } from '@/iam'
-import { track } from '@/ga'
+import { completed } from './report'
 import * as net from './net'
 import type { Account } from '@/accounts'
 
@@ -13,7 +13,7 @@ export async function add(): Promise<Account | Error> {
   if (res instanceof Error) return res
 
   updateMe(res)
-  track('purchases.completed', { method: 'free' })
+  completed('free')
 
   return res
 }

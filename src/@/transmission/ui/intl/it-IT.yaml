@@ -10,17 +10,10 @@ settings:
   expenses:
     description: Spese condivise e attività finanziaria
     title: Spese
-  adventures:
-    title: Avventure
-    description: Spese dell’avventura e membri
 permission:
-  prompt: >-
-    Attiva le notifiche per ricevere aggiornamenti istantanei su spese, ricevute
-    e altre attività.
+  prompt: Attiva le notifiche per ricevere aggiornamenti istantanei su spese, ricevute e altre attività.
   button: Attiva le notifiche
   dismiss: Chiudi
-  dismissed: >-
-    Puoi sempre attivare le notifiche in un secondo momento dalle impostazioni
-    del tuo account.
+  dismissed: Puoi sempre attivare le notifiche in un secondo momento dalle impostazioni del tuo account.
   later: Fallo dopo
   comment: Non utilizziamo le notifiche per scopi di marketing.

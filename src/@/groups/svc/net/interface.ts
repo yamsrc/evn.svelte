@@ -3,7 +3,6 @@ import type { Contact } from '@/contacts/svc/net'
 import type { Group } from './Group'
 
 const groups = origin.resource<Group>('/groups/', { credentials: 'include' })
-// const invitations = origin.resource<Group>('/groups/invitations/', { credentials: 'include' })
 
 export type Initial = Pick<Group, 'name'> & Partial<Pick<Group, 'picture' | 'reduction'>> & { participants?: string[] }
 export type Editable = Partial<Pick<Group, 'name' | 'picture' | 'reduction'>>

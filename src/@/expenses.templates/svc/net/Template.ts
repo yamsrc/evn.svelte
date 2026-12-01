@@ -6,8 +6,8 @@ export interface Template {
   participants: Participants
   mode?: 'sums' | 'shares'
   links?: Link[]
-  _version: number
-  _deleted?: number | null
+  VERSION: number
+  DELETED?: number | null
 }
 
 type Participants = Record<string, Participant>

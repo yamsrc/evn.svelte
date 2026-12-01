@@ -89,11 +89,6 @@ inputs:
           input: Add Friends Even\nif They're Not on Evnly
         body:
           input: No app? No problem. Invite anyone by link, and they can see their share instantly. Splitting bills has never been easier, even for friends who haven't joined Evnly yet.
-      adventures:
-        title:
-          input: Adventures
-        body:
-          input: Adventures are for those who want to spend equally — be it a voyage together, a night out at the bar, or just shared household expenses. Evnly makes it effortless to track, split, and settle bills so everyone pays their fair share.
     tryItNow:
       input: Try It Now
       context: CTA link button

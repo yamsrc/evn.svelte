@@ -4,7 +4,8 @@ import type { PageServerLoad } from './$types'
 
 export const load: PageServerLoad = ({ request, setHeaders }) => {
   setHeaders({
-    'cache-control': 'public, max-age=3600',
+    // private: the edge cache keeps one copy of a page whatever its `vary`
+    'cache-control': 'private, max-age=3600',
     vary: 'accept-language',
   })
 

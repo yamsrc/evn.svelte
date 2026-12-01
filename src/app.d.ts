@@ -10,8 +10,6 @@ declare global {
 
   interface Window {
     webkit?: { messageHandlers?: WebkitMessageHandlers }
-    dataLayer: unknown[]
-    gtag?: any
   }
 
   namespace App {
@@ -37,7 +35,10 @@ declare global {
       participants?: ParticipantsState
     }
 
-    // interface Platform {}
+    /** What Cloudflare tells of the request, absent in dev */
+    interface Platform {
+      cf?: { country?: string }
+    }
   }
 
   namespace Intl {

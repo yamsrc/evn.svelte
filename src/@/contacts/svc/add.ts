@@ -1,7 +1,7 @@
 import { ensure, sync } from 'svas'
 import { account } from '@/iam'
-import { track } from '@/ga'
 import { internal } from './store'
+import * as report from './report'
 import * as net from './net'
 
 export async function add(body: net.Post): Promise<net.Contact | Error> {
@@ -12,7 +12,7 @@ export async function add(body: net.Post): Promise<net.Contact | Error> {
     return res
 
   sync(internal, res)
-  track('contacts.created')
+  report.created()
 
   return res
 }

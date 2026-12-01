@@ -1,6 +1,7 @@
 import { writable, type Readable, type Writable } from 'svelte/store'
 import { ensure } from 'svas'
 import { account } from '@/iam'
+import { uploaded as report } from './report'
 import * as net from './net'
 
 export function upload(file: File): Readable<Progress> {
@@ -15,6 +16,7 @@ export function upload(file: File): Readable<Progress> {
     const [entry, emitter] = uploaded
 
     set(progress, { status: 'creating', picture: entry.id })
+    report()
 
     emitter.on('create', function handle(receipt) {
       emitter.off('create', handle)

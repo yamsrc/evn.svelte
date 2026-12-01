@@ -1,0 +1,54 @@
+context: Mount 'consent' context
+inputs:
+  title:
+    input: Your privacy choices
+    context: Consent banner heading
+  manage:
+    input: Cookies
+  description:
+    input: We use cookies for essential functions and, with your consent, analytics and personalized ads with our partners.
+    context: "Consent banner body: essential cookies always, analytics and personalized advertising with partners only with consent"
+  allow:
+    input: Allow all
+    context: "Consent: grant analytics and advertising cookies (button)"
+  choose:
+    input: Customize
+    context: "Consent banner: link under the card that opens the per-category choices"
+  choices:
+    input: Cookie settings
+    context: Heading of the per-category consent choices
+  choicesHint:
+    input: Choose what we may store on your device. You can change this at any time.
+    context: Subheading of the per-category consent choices
+  necessary:
+    input: Necessary
+    context: "Consent category label: cookies required for the site to work, always on"
+  necessaryHint:
+    input: Keep you signed in and the site secure. Always on.
+    context: "Consent category explanation: necessary cookies, one line"
+  analytics:
+    input: Analytics
+    context: "Consent category label: traffic measurement cookies"
+  analyticsHint:
+    input: Measure visits and how the site is used, so we can improve it.
+    context: "Consent category explanation: analytics cookies, one line"
+  ads:
+    input: Advertising
+    context: "Consent category label: advertising cookies"
+  adsHint:
+    input: Measure and personalize ads, including with our advertising partners.
+    context: "Consent category explanation: advertising cookies, one line"
+  save:
+    input: Save choices
+    context: "Consent: save the per-category choices (button)"
+  accept:
+    input: Accept
+    context: "Consent banner: grant analytics and advertising cookies (button)"
+  reject:
+    input: Reject
+    context: "Consent banner: refuse non-essential cookies (button)"
+  privacy:
+    input: Privacy Policy
+    context: Link under the consent banner to the privacy policy
+  policy:
+    input: /privacy/

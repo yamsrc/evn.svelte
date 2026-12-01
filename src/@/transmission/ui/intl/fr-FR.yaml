@@ -10,17 +10,10 @@ settings:
   expenses:
     description: Dépenses partagées et activités d’argent
     title: Dépenses
-  adventures:
-    title: Aventures
-    description: Dépenses d’aventure et membres
 permission:
-  prompt: >-
-    Activez les notifications pour recevoir des mises à jour instantanées sur
-    les dépenses, les reçus et d'autres activités.
+  prompt: Activez les notifications pour recevoir des mises à jour instantanées sur les dépenses, les reçus et d'autres activités.
   button: Activer les notifications
   dismiss: Fermer
-  dismissed: >-
-    Vous pourrez toujours activer les notifications plus tard dans les
-    paramètres de votre compte.
+  dismissed: Vous pourrez toujours activer les notifications plus tard dans les paramètres de votre compte.
   later: Fais-le plus tard
   comment: Nous n'utilisons pas les notifications à des fins de marketing.

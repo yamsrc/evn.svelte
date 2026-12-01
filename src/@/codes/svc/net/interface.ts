@@ -1,4 +1,4 @@
-import { origin } from '@/net'
+import { origin, type GenericError } from '@/net'
 import type { Account } from '@/accounts'
 import type { Code } from './Code'
 
@@ -9,8 +9,9 @@ export interface Post {
   code?: string
 }
 
-export async function create(body: Post): Promise<Code | Error> {
-  return codes.json({ method: 'POST', body })
+/** Refused with `{ code }` and `422` */
+export async function create(body: Post): Promise<Code | GenericError<{ code?: string }>> {
+  return codes.json<Code, GenericError<{ code?: string }>>({ method: 'POST', body })
 }
 
 export async function claim(identity: string, id: string): Promise<Account | Error> {

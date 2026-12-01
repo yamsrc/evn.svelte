@@ -65,10 +65,6 @@ export type Dictionary = {
             title: string
             body: string
           }
-          adventures: {
-            title: string
-            body: string
-          }
         }
         tryItNow: string
       }

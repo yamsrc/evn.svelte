@@ -2,18 +2,12 @@ account:
   title: Trasferimento account
   description: Qualcuno ha creato questo account e lo sta trasferendo a te.
   accept: Accetta account
-  content0: >-
-    Per assumere la proprietà, imposta i tuoi dettagli di accesso. Questo non
-    creerà un nuovo account — ti darà solo accesso a questo.
-  content1: >-
-    Questo non creerà un nuovo account — ti permetterà semplicemente di accedere
-    e gestire questo.
+  content0: Per assumere la proprietà, imposta i tuoi dettagli di accesso. Questo non creerà un nuovo account — ti darà solo accesso a questo.
+  content1: Questo non creerà un nuovo account — ti permetterà semplicemente di accedere e gestire questo.
   conflict:
-    content0: >-
+    content0: |-
       !js
-
-      (name) => `${name}, per accettare questo account, verrai disconnesso dal
-      tuo attuale e dovrai impostare nuove credenziali di accesso.`
+      (name) => `${name}, per accettare questo account, verrai disconnesso dal tuo attuale e dovrai impostare nuove credenziali di accesso.`
     content1: "Questo non unirà gli account: passerai semplicemente a quello nuovo."
   switch: Cambia account
   expired:
@@ -22,30 +16,22 @@ account:
     title: Trasferimento scaduto
   og:
     tile: Prendi il controllo del tuo account su Evnly.
-    description: >-
+    description: |-
       !js
-
-      (name) => `${name}, questo account è stato creato per te. Prendine
-      possesso impostando i tuoi dati di accesso.`
+      (name) => `${name}, questo account è stato creato per te. Prendine possesso impostando i tuoi dati di accesso.`
 actions:
   discard: Rifiuta
   close: Chiudi
 friends:
   app:
-    description: >-
-      Il modo intelligente per tenere traccia di chi deve cosa a chi, insieme
-      agli amici.
+    description: Il modo intelligente per tenere traccia di chi deve cosa a chi, insieme agli amici.
   inviter:
-    description: >-
+    description: |-
       !js
-
-      (name) => `Sei stato invitato da ${name}. Registrati o accedi, ed è tutto
-      pronto!`
+      (name) => `Sei stato invitato da ${name}. Registrati o accedi, ed è tutto pronto!`
   accept: Inizia a usare Evnly
   og:
-    description: >-
-      Tieni traccia delle spese condivise, dividi i costi e rimani sincronizzato
-      — insieme su Evnly.
+    description: Tieni traccia delle spese condivise, dividi i costi e rimani sincronizzato — insieme su Evnly.
     title: |-
       !js
       (name) => `Unisciti a ${name} su Evnly`
@@ -54,60 +40,35 @@ friends:
     description: Accedi o crea un account per continuare.
     accept: Connetti
     decline: Non ora
-    content: >-
+    content: |-
       !js
-
-      (name) => `${name} vuole connettersi con te su Evnly per tenere traccia
-      delle spese condivise.`
+      (name) => `${name} vuole connettersi con te su Evnly per tenere traccia delle spese condivise.`
 group:
   og:
     title: |-
       !js
       (groupName) => `Unisciti a ${groupName} su Evnly`
-    description: >-
+    description: |-
       !js
-
-      (names) => `Dividi le spese con ${new Intl.ListFormat("it", { style:
-      "long", type: "conjunction" }).format(names)}`
+      (names) => `Dividi le spese con ${new Intl.ListFormat("it", { style: "long", type: "conjunction" }).format(names)}`
   dialog:
     title: |-
       !js
       (groupname) => `Unisciti a ${groupname}`
     join: Unisciti
     decline: Rifiuta
-adventures:
-  og:
-    title: |-
-      !js
-      (title) => `Unisciti a ${title} su Evnly`
-    description: Dividi le spese d’avventura e tieni i conti in pari — insieme su Evnly.
-  dialog:
-    title: |-
-      !js
-      (title) => `Unisciti a ${title}`
-    join: Partecipa
-    decline: Ignora
-    description: |-
-      !js
-      (name, gender) => `${name} ti invita a unirti all’avventura`
-    heading: Invito all’avventura
 receipts:
   og:
     title: |-
       !js
       (title) => `Unisciti a ${title} su Evnly`
-    description: >-
-      Dividi uno scontrino e tieni traccia di chi deve cosa a chi — tutto
-      insieme su Evnly.
+    description: Dividi uno scontrino e tieni traccia di chi deve cosa a chi — tutto insieme su Evnly.
   dialog:
     join: Unisciti
     decline: Rifiuta
     title: Invito a dividere il conto
-    description: >-
+    description: |-
       !js
-
-      (name, gender) => gender === "he" ? `${name} ti invita a dividere un
-      conto` : gender === "she" ? `${name} ti invita a dividere un conto` :
-      `${name} ti invita a dividere un conto`
+      (name, gender) => gender === "he" ? `${name} ti invita a dividere un conto` : gender === "she" ? `${name} ti invita a dividere un conto` : `${name} ti invita a dividere un conto`
     balance:
       total: Totale conto

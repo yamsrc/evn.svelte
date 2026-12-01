@@ -13,7 +13,7 @@
   const desc = $derived(
     description(
       {
-        date: receipt._created,
+        date: receipt.CREATED,
         location: receipt.merchant?.location,
       },
       $locale,
