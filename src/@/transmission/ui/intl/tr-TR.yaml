@@ -10,13 +10,8 @@ settings:
   expenses:
     description: Paylaşılan harcamalar ve para hareketleri
     title: Giderler
-  adventures:
-    title: Macera
-    description: Macera harcamaları ve üyeler
 permission:
-  prompt: >-
-    Giderler, makbuzlar ve diğer aktivitelerle ilgili anlık güncellemeler almak
-    için bildirimleri açın.
+  prompt: Giderler, makbuzlar ve diğer aktivitelerle ilgili anlık güncellemeler almak için bildirimleri açın.
   button: Bildirimleri etkinleştir
   dismiss: Kapat
   dismissed: Bildirimleri dilediğin zaman hesap ayarlarından etkinleştirebilirsin.

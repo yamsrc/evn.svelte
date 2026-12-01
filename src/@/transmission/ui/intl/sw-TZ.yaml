@@ -10,17 +10,10 @@ settings:
   expenses:
     description: Matumizi ya pamoja na shughuli za fedha
     title: Matumizi
-  adventures:
-    title: Matukio
-    description: Gharama za safari na wanachama
 permission:
-  prompt: >-
-    Washa arifa ili upate masasisho ya papo hapo kuhusu matumizi, risiti na
-    shughuli nyingine.
+  prompt: Washa arifa ili upate masasisho ya papo hapo kuhusu matumizi, risiti na shughuli nyingine.
   button: Washa arifa
   dismiss: Funga
-  dismissed: >-
-    Unaweza kuwasha arifa wakati wowote baadaye katika mipangilio ya akaunti
-    yako.
+  dismissed: Unaweza kuwasha arifa wakati wowote baadaye katika mipangilio ya akaunti yako.
   later: Fanya baadaye
   comment: Hatutumii arifa kwa madhumuni ya uuzaji.

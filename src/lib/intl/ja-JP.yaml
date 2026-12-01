@@ -19,8 +19,6 @@ actions:
   save: 保存
   create: 作成
   slide: スワイプ
-  adventures:
-    adventure: 冒険を始める
   expenses:
     split: 割り勘
   scan: スキャン
@@ -165,9 +163,6 @@ home:
 search:
   empty: 結果が見つかりませんでした
 dir: ltr
-adventures:
-  title: 冒険
-  delete: 長押しで削除
 participants:
   add:
     button: 参加者を追加

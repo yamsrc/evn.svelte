@@ -26,13 +26,12 @@ export const sections = (dict: Dictionary, notifications: Notification[]): Secti
   {
     id: 'expenses',
     href: '/expenses/',
-    nested: ['/adventures/', '/receipts/'],
+    nested: ['/receipts/'],
     label: dict.nav.expenses,
     Icon: Wallet,
     unseen: notifications.some(
       (n) =>
         n.domain === 'expenses' ||
-        n.domain === 'adventures' ||
         n.domain === 'receipts' ||
         (n.domain === 'contacts' && n.event === 'transferred'),
     ),

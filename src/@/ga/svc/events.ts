@@ -11,7 +11,6 @@ export type HelloCta =
   | 'browser'
   | 'groups'
   | 'invite'
-  | 'adventures'
 
 export type EventMap = {
   /** User explores the app in demo mode without creating an account. */

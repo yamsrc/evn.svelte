@@ -29,24 +29,6 @@ type Payloads = Constrain<{
       balance: number
     }
   }
-  adventures: {
-    joined: {
-      title: string
-      identities: string[]
-    }
-    expense: {
-      title: string
-      expense: {
-        id: string
-        title: string
-        location?: string
-        date: string
-        amount: number
-        payer: string
-        attachments: string[]
-      }
-    }
-  }
   receipts: {
     joined: {
       id: string

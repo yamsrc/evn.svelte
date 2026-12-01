@@ -8,7 +8,6 @@
   import { expenses } from '@/expenses'
   import { contacts } from '@/contacts'
   import { Section, Header } from '@/app/ui'
-  import { adventures } from '@/adventures'
   import { dict } from '$lib/intl/dev'
   import type { Domain, Event } from '@/transmission'
   import type { Notification, Of, PayloadOf } from '@/notifications'
@@ -77,46 +76,6 @@
           identities: group.identities.filter((id) => id !== acc.id).slice(0, 1),
         }),
       )
-    }
-
-    // Adventures
-    const adventuresList = $adventures
-
-    if (ok(adventuresList)) {
-      const adventure = adventuresList[0]
-
-      if (adventure) {
-        result.unshift(
-          create(i++, acc.id, 'adventures', 'joined', adventure.id, {
-            title: adventure.title,
-            identities: [acc.id],
-          }),
-        )
-
-        const others = Object.keys(adventure.participants).filter((id) => id !== acc.id)
-
-        if (others.length > 0)
-          result.unshift(
-            create(i++, acc.id, 'adventures', 'joined', adventure.id, {
-              title: adventure.title,
-              identities: others.slice(0, MAX_IDENTITIES),
-            }),
-          )
-
-        result.unshift(
-          create(i++, acc.id, 'adventures', 'expense', adventure.id, {
-            title: adventure.title,
-            expense: {
-              id: 'mock-expense-id',
-              title: 'Sample Adventure Expense',
-              date: new Date().toISOString(),
-              amount: 4500,
-              payer: acc.id,
-              attachments: [],
-            },
-          }),
-        )
-      }
     }
 
     // Receipts: joined

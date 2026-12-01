@@ -1,7 +1,6 @@
 <script lang="ts">
   import Users from '@lucide/svelte/icons/users'
   import UserPlus from '@lucide/svelte/icons/user-plus'
-  import Briefcase from '@lucide/svelte/icons/briefcase'
   import { cloudinary } from '@/media/ui'
   import { track, type HelloCta } from '@/ga'
   import { dict } from '../intl'
@@ -9,7 +8,7 @@
   const cardDefs: {
     id: string
     name: HelloCta
-    key: 'groups' | 'invite' | 'adventures'
+    key: 'groups' | 'invite'
     Icon: typeof Users
     bg: string
   }[] = [
@@ -26,13 +25,6 @@
       key: 'invite',
       Icon: UserPlus,
       bg: 'bg-[#A33301]',
-    },
-    {
-      id: 'simple-3_wkwxxl',
-      name: 'adventures',
-      key: 'adventures',
-      Icon: Briefcase,
-      bg: 'bg-[#872301]',
     },
   ]
 
