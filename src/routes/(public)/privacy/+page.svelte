@@ -149,12 +149,10 @@
         These reports never carry names, email addresses, titles, comments, pictures or amounts.
       </p>
 
-      <h3 class="text-xl font-semibold mb-3">Google</h3>
+      <h3 class="text-xl font-semibold mb-3">Advertising</h3>
       <p class="mb-4">
-        We also use Google Tag Manager and Google Analytics, which receive the same events. Until you allow
-        analytics, they store nothing on your device and receive only reports without cookies. We show no
-        advertisements in the App. If you allow advertising, Google may use its cookies to measure the
-        advertisements that brought you to us, and we record the identifier of the click on them.
+        We show no advertisements in the App. If you allow advertising, we record the identifier of the click on
+        the advertisement that brought you to us.
       </p>
 
       <h3 class="text-xl font-semibold mb-3">Your consent and what is kept on your device</h3>
@@ -170,12 +168,11 @@
         </li>
         <li>
           <strong>Analytics, if allowed:</strong>
-          an identifier of your browser, one of the visit that ends after 30 minutes without activity, and the
-          cookies of Google Analytics
+          an identifier of your browser, and one of the visit that ends after 30 minutes without activity
         </li>
         <li>
           <strong>Advertising, if allowed:</strong>
-          the advertising cookies of Google
+          nothing; only the click above is recorded
         </li>
       </ul>
       <p class="mb-4">
